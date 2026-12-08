@@ -1,0 +1,92 @@
+html{
+    height:100%;
+    width:100%;
+}
+body{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+    background-color:cornsilk;
+    line-height: 1.6;
+    margin:0;
+    padding:0;
+    color:#333;
+}
+header{
+    background-color:#333;
+    color:#fff;
+    padding:1rem;
+}
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+
+}
+nav ul li{
+    display:inline-block;
+    margin-right:1rem;
+}
+nav ul li a{
+    color:#fff;
+    text-decoration:none; 
+    padding:0.5rem 1rem;
+}
+nav ul li a:hover{
+    background-color:#444;
+}
+main{
+    padding:1rem;
+}
+section{
+    margin-bottom:2rem;
+}
+h2{
+    font-size:1.8rem;
+    margin-bottom:1rem;
+}
+p{
+    margin-bottom:1rem;
+}
+blockquote{
+    font-style:italic;
+    padding:1rem;
+    border-left:5px solid #333;
+    margin-bottom:1rem;
+}
+#Famous-Books{
+    background-image:url("https://static.vecteezy.com/system/resources/previews/059/964/100/non_2x/a-pile-of-books-is-shown-in-this-photo.jpg");
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+    padding:4rem;
+    border-radius:20px;
+    margin:20px;
+    margin-bottom:40px; 
+}
+#Famous-Theories{
+    background-image:url("https://as1.ftcdn.net/v2/jpg/08/13/94/06/1000_F_813940628_FxdslczyehqQfC1OrpqF17zT4mdsODld.jpg");
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+    padding:4rem;
+    border-radius:20px;
+    margin:20px;
+    margin-bottom:40px;
+
+}
+#Nobel-Prizes{
+    background-image:url("https://assets.simpleviewcms.com/simpleview/image/fetch/c_fill,h_1080,w_1920/f_jpg/q_65/https://media.newmindmedia.com/TellUs/image/%3Ffile%3D_KFA4446-4_1036070617.jpg&dh%3D533&dw%3D800&cropX%3D160&cropY%3D0&cropH%3D1152&cropW%3D1728&t%3D4");
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+    padding:4rem;
+    border-radius:20px;
+    margin:20px;
+    margin-bottom:40px;
+}
+footer{
+    background-color:#333;
+    color:#fff;
+    text-align:center;
+    padding:1rem;
+
+}
